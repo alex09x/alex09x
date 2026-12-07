@@ -2,7 +2,7 @@
 
 Systems engineer in Los Angeles, California. I build tools for Rust development, distributed systems and low-latency market data. I work mostly in C++, Rust, Go and Python.
 
-[About](https://prod.codes/about/) · [Engineering notes](https://prod.codes/blog/) · [Email](mailto:alex@prod.codes)
+[About](https://prod.codes/about/) · [Engineering notes](https://prod.codes/blog/)
 
 ## New in the portfolio
 
