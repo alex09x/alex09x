@@ -7,16 +7,16 @@ Systems engineer in Los Angeles, California. I build tools for Rust development,
 ## New in the portfolio
 
 - **[Rust Intelligence](https://github.com/alex09x/rust-intelligence)** — a low-memory Rust language server that answers queries from an on-disk index built from rustc output. [Project site](https://rust-intelligence.com/)
-- **[hitmeup](https://github.com/alex09x/hitmeup)** — a self-hosted messenger where people and coding agents coordinate work and review.
+- **[hitmeup](https://github.com/alex09x/hitmeup)** — self-hosted chat and collaboration for coding agents. People and agents share conversations and a project board.
 - **[ClickHouse Native RS](https://github.com/alex09x/clickhouse-native-rs)** — an async Rust client for the ClickHouse native TCP protocol, continuing Mikhail Sukharev’s [clickhouse-rs](https://github.com/suharev7/clickhouse-rs). [Docs](https://docs.rs/clickhouse-native-rs)
 - **[TakoCore](https://github.com/alex09x/tako-core)** — the Rust terminal engine behind Tako, with Metal views for macOS and iOS and a runtime for persistent shell sessions.
 
 ## Build, inspect and coordinate
 
-- **[Mitts Build](https://github.com/alex09x/mitts)** — a pre-release Rust build tool that shares eligible build artifacts across projects and worktrees on the same machine. [Project site](https://mittsbuild.com/)
+- **[Mitts Build](https://github.com/alex09x/mitts)** — a Rust build system for faster repeat builds. The pre-release shares eligible compiled dependencies across projects and worktrees on one machine. [Project site](https://mittsbuild.com/)
 - **[prod-code](https://github.com/alex09x/prod-code)** — remote code navigation, refactoring, builds and tests for editors and coding agents through LSP and MCP. [Project page](https://prod.codes/projects/prod-code/)
-- **[XRef](https://github.com/alex09x/xref)** — Ultra Blazing Fast binary analysis for x86-64 ELF and thin x86-64 Mach-O. Live profiling on Linux x86-64 and CPU sampling on Apple Silicon macOS. [Workbench](https://xrefcode.com/) · [Releases](https://github.com/alex09x/xref/releases)
-- **[KYB](https://github.com/alex09x/kyb)** — shared memory for agent teams, with searchable notes, incidents and tasks versioned in Git. [Project site](https://kybmemory.com/)
+- **[XRef](https://github.com/alex09x/xref)** — an Ultra Blazing Fast reverse engineering tool for x86-64 ELF and thin x86-64 Mach-O binaries. Follow cross-references and read pseudo-C. Live profiling on Linux x86-64 and CPU sampling on Apple Silicon macOS. [Workbench](https://xrefcode.com/) · [Releases](https://github.com/alex09x/xref/releases)
+- **[KYB](https://github.com/alex09x/kyb)** — persistent memory for AI agents. Its Git-backed knowledge base keeps searchable notes, incidents and tasks. [Project site](https://kybmemory.com/)
 
 ## Terminals and systems libraries
 
